@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Dmitry and Ulyana//Wedding Invitation//RU
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:wedding-20270721-dmitry-ulyana@wedding.local
+DTSTAMP:20261203T000000Z
+DTSTART:20270721T110000Z
+DTEND:20270721T200000Z
+SUMMARY:Свадьба Дмитрия и Ульяны
+LOCATION:База отдыха «Точка отдыха»\, станица
+  Бакинская\, Северная улица\, 2
+DESCRIPTION:14:00 — заселение\n15:00 — сбор гостей\n
+ 16:00 — выездная церемония\n17:00 — банкет\n
+ 23:00 — финал вечера
+URL:https://yandex.ru/maps/org/tochka_otdykha/11507022368/
+END:VEVENT
+END:VCALENDAR

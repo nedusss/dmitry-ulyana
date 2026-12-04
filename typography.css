@@ -1,0 +1,55 @@
+@font-face {
+  font-family: Lora;
+  src: url(assets/lora.ttf) format("truetype");
+  font-weight: 400 700;
+  font-display: swap;
+}
+
+:root {
+  --body-serif: Lora, Georgia, serif;
+  --serif: var(--body-serif);
+}
+
+body { font: 400 16px/1.55 var(--body-serif); }
+.hero h1, .hero-date, .hero-time { font-family: Playfair, Georgia, serif; }
+.hero-invitation { font-size: clamp(13px, 3.6cqi, 19px); }
+.hero-place span { font-size: clamp(11px, 3.1cqi, 16px); }
+
+.hero-role {
+  position: absolute;
+  top: 24.9%;
+  left: calc(var(--role-x) * 1%);
+  width: calc(var(--role-width) * 1%);
+  height: 4.2%;
+  display: grid;
+  place-items: center;
+  isolation: isolate;
+  font: 500 3.7cqi/1 var(--body-serif);
+  letter-spacing: .035em;
+}
+
+.hero-role::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: url(assets/childhood-cover.jpg) calc(var(--role-x) * -1cqi) -39.6cqi / 100cqi auto no-repeat;
+  mask-image: linear-gradient(transparent, #000 14% 88%, transparent), linear-gradient(90deg, transparent, #000 5% 95%, transparent);
+  mask-composite: intersect;
+}
+
+.hero-role-groom { --role-x: 20.7; --role-width: 18.5; }
+.hero-role-bride { --role-x: 59.1; --role-width: 22.8; }
+.greeting p { font: 400 clamp(16px, 4.1vw, 20px)/1.5 var(--body-serif); }
+.venue-address, .dress > p, .details li { font-size: clamp(16px, 3.85vw, 19px); }
+.schedule h3 { font-size: clamp(15px, 3.8vw, 20px); font-weight: 600; }
+.schedule p { font-size: clamp(13px, 3.4vw, 16px); }
+.schedule time { font-weight: 600; }
+.palette li { font-size: clamp(13px, 3.3vw, 16px); }
+.calendar-place, .demo-note { font-size: 14px; }
+.calendar th { font-size: 11px; }
+.calendar td { font-size: 14px; }
+.button, .outfit-choices summary, .outfit-choices button { font: 500 16px/1.25 var(--body-serif); }
+.outfits figcaption, .form-status { font-size: 15px; }
+form label, form legend { font-size: 16px; font-weight: 500; }
+form input { font: 400 16px/1.4 var(--body-serif); }

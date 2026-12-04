@@ -194,8 +194,16 @@ form button{justify-self:start}
 .date-section{border-radius:16px 16px 17% 17% / 16px 16px 9% 9%}
 .calendar-actions{display:grid;justify-items:center;gap:4px;margin-top:20px}
 .calendar-actions a{margin:0;font-size:14px}
-.calendar-save{display:inline-flex;align-items:center;min-height:44px;padding:8px 17px;border:1px solid #fff8e69c;border-radius:100px;background:#362a224f;transition:background .22s}
+.calendar-picker{width:min(100%,245px)}
+.calendar-save{display:flex;align-items:center;justify-content:center;gap:12px;min-height:44px;padding:8px 15px;border:1px solid #fff8e69c;border-radius:100px;background:#362a224f;list-style:none;cursor:pointer;transition:background .22s}
+.calendar-save::-webkit-details-marker{display:none}
+.calendar-save::after{content:"";width:7px;height:7px;border-right:1px solid currentColor;border-bottom:1px solid currentColor;transform:translateY(-2px) rotate(45deg)}
+.calendar-picker[open] .calendar-save::after{transform:translateY(2px) rotate(225deg)}
 .calendar-save:hover,.calendar-save:focus-visible{background:#fff8e62b}
+.calendar-options{margin:8px 0 0;padding:4px 12px;border:1px solid #fff8e665;border-radius:16px;background:#31281f;list-style:none}
+.calendar-options li+li{border-top:1px solid #fff8e629}
+.calendar-options a{display:grid;min-height:44px;place-items:center;padding:5px 0}
+.calendar-options a:hover,.calendar-options a:focus-visible{text-decoration:underline;text-underline-offset:4px}
 .invite-track.is-offscreen{animation-play-state:paused}
 .calendar-place .arrow-icon{transition:transform .25s ease}
 .calendar-place:hover .arrow-icon,.calendar-place:focus-visible .arrow-icon{transform:translate(3px,3px)}

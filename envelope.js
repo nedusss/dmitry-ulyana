@@ -33,6 +33,7 @@
   async function openInvitation(withMusic = false) {
     if (openButton.getAttribute("aria-disabled") === "true") return;
     openButton.setAttribute("aria-disabled", "true");
+    if (withMusic) music.preload = "auto";
     const animate = !reducedMotion.matches;
     if (animate) {
       envelope.classList.add("envelope-opening");

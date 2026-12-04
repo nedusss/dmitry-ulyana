@@ -196,7 +196,6 @@ form button{justify-self:start}
 .calendar-actions a{margin:0;font-size:14px}
 .calendar-save{display:inline-flex;align-items:center;min-height:44px;padding:8px 17px;border:1px solid #fff8e69c;border-radius:100px;background:#362a224f;transition:background .22s}
 .calendar-save:hover,.calendar-save:focus-visible{background:#fff8e62b}
-.calendar-apple{display:inline-grid;place-items:center;min-height:44px;text-decoration:underline;text-underline-offset:4px}
 .invite-track.is-offscreen{animation-play-state:paused}
 .calendar-place .arrow-icon{transition:transform .25s ease}
 .calendar-place:hover .arrow-icon,.calendar-place:focus-visible .arrow-icon{transform:translate(3px,3px)}

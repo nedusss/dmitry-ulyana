@@ -34,6 +34,17 @@ h3{font:400 24px/1.2 var(--serif)}
 .hero-portrait img{mask-image:linear-gradient(transparent,#000 15cqi)}
 .hero h1{position:absolute;top:34.8%;left:0;right:0;transform:translateY(-50%);text-align:center;white-space:nowrap;font:400 4.8cqi/1.1 var(--serif)}
 .calendar-place:hover{text-decoration:underline;text-underline-offset:5px}
+.arrow-icon {
+  display: block;
+  flex: none;
+  width: 1em;
+  height: 1em;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.65;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
 .button{font:600 13px/1.3 system-ui,sans-serif;letter-spacing:.02em;display:inline-flex;align-items:center;justify-content:center;gap:18px;min-height:48px;padding:12px 21px;border:1px solid var(--ink);border-radius:0;background:var(--ink);color:var(--vanilla);cursor:pointer;transition:background .2s,color .2s}
 .button:hover{background:var(--brown)}
 .button-light{background:transparent;color:inherit;border-color:currentColor}
@@ -185,8 +196,8 @@ form button{justify-self:start}
 .calendar-actions a{margin:0;font-size:14px}
 .calendar-save{display:inline-flex;align-items:center;min-height:44px;padding:8px 17px;border:1px solid #fff8e69c;border-radius:100px;background:#362a224f;transition:background .22s}
 .calendar-save:hover,.calendar-save:focus-visible{background:#fff8e62b}
-.calendar-place span{transition:transform .25s ease}
-.calendar-place:hover span,.calendar-place:focus-visible span{transform:translate(3px,3px)}
+.calendar-place .arrow-icon{transition:transform .25s ease}
+.calendar-place:hover .arrow-icon,.calendar-place:focus-visible .arrow-icon{transform:translate(3px,3px)}
 
 .venue-photo-link{position:relative;display:block;margin:22px auto 0;border-radius:12px 12px 18% 18%;overflow:hidden}
 .venue-photo-link .venue-photo{margin:0;transition:transform .55s ease}

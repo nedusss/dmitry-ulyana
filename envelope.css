@@ -1,5 +1,4 @@
 .envelope-intro {
-  --paper-grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='grain'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.82' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Cpath fill='%23fff' filter='url(%23grain)' opacity='.32' d='M0 0h160v160H0z'/%3E%3C/svg%3E");
   position: fixed;
   inset: 0;
   width: 100%;
@@ -81,8 +80,7 @@ html:has(.envelope-intro[open]) { overflow: hidden; scrollbar-gutter: auto; }
 
 .envelope-back {
   inset: 1% .35% .45%;
-  background: var(--paper-grain), linear-gradient(160deg, #64463b, #33201a);
-  background-blend-mode: soft-light, normal;
+  background: linear-gradient(160deg, #64463b, #33201a);
   box-shadow: 0 27px 43px -17px #603c24a6, 0 7px 13px #65412820;
 }
 
@@ -92,7 +90,7 @@ html:has(.envelope-intro[open]) { overflow: hidden; scrollbar-gutter: auto; }
 }
 
 .envelope-front, .envelope-flap::before {
-  background: url(assets/envelope-lace.png) 50.79% 49.65% / 142.539% 183.871% no-repeat;
+  background: url(assets/envelope-lace.webp) 50.79% 49.65% / 142.539% 183.871% no-repeat;
 }
 
 .envelope-flap, .envelope-flap::before, .envelope-flap::after {
@@ -114,8 +112,7 @@ html:has(.envelope-intro[open]) { overflow: hidden; scrollbar-gutter: auto; }
 
 .envelope-flap::after {
   transform: rotateY(180deg);
-  background: var(--paper-grain), linear-gradient(165deg, #4a2e27, #765448 58%, #50362e);
-  background-blend-mode: soft-light, normal;
+  background: linear-gradient(165deg, #4a2e27, #765448 58%, #50362e);
 }
 
 .envelope-seal {

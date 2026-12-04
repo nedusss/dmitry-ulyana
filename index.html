@@ -9,13 +9,13 @@
   <link rel="icon" href="data:,">
   <link rel="preload" href="assets/great-vibes-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/lora.ttf" as="font" type="font/ttf" crossorigin>
-  <link rel="preload" href="assets/envelope-lace.png" as="image">
-  <link rel="stylesheet" href="style.css?v=vector-arrows">
+  <link rel="preload" href="assets/envelope-lace.webp" as="image" type="image/webp">
+  <link rel="stylesheet" href="style.css?v=mobile-calendar">
   <link rel="stylesheet" href="typography.css?v=1">
-  <link rel="stylesheet" href="envelope.css?v=22">
+  <link rel="stylesheet" href="envelope.css?v=23">
   <script src="invitation.js?v=google-rsvp-live" defer></script>
-  <script src="sections.js?v=reveal" defer></script>
-  <script src="envelope.js?v=9" defer></script>
+  <script src="sections.js?v=mobile-calendar" defer></script>
+  <script src="envelope.js?v=10" defer></script>
 </head>
 <body>
   <dialog class="envelope-intro" aria-labelledby="envelope-title">
@@ -27,7 +27,7 @@
             <span class="envelope-back"></span>
             <span class="envelope-front"></span>
             <span class="envelope-flap">
-              <img class="envelope-seal" src="assets/gold-seal-cutout.png" width="520" height="520" alt="">
+              <img class="envelope-seal" src="assets/gold-seal-cutout.webp" width="320" height="320" alt="">
             </span>
           </span>
           <span class="envelope-prompt" aria-hidden="true">Открыть приглашение
@@ -54,7 +54,7 @@
         </div>
       </div>
       <figure class="hero-portrait">
-        <img src="assets/childhood-cover.jpg" width="960" height="1280" alt="Детский портрет жениха и невесты на фоне бумаги с нарисованным сердцем" fetchpriority="high" decoding="async">
+        <img src="assets/childhood-cover.jpg" width="960" height="1280" alt="Детский портрет жениха и невесты на фоне бумаги с нарисованным сердцем" decoding="async">
         <span class="hero-role hero-role-groom">Жених</span>
         <span class="hero-role hero-role-bride">Невеста</span>
         <h1 id="names">Дмитрий и Ульяна</h1>
@@ -91,7 +91,8 @@
           </table>
         </div>
         <div class="calendar-actions">
-          <a class="calendar-save" href="assets/wedding.ics" download>Добавить в календарь</a>
+          <a class="calendar-save" href="assets/wedding.ics?v=2">Добавить в календарь</a>
+          <a class="calendar-apple" href="webcal://nedusss.github.io/dmitry-ulyana/assets/wedding.ics">Подписаться в Календаре Apple</a>
           <a class="calendar-place" href="#venue">Станица Бакинская
             <svg class="arrow-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m5 5 14 14m0-11v11H8"/></svg>
           </a>

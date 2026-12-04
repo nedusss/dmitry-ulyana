@@ -5,6 +5,20 @@
   const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
   const music = document.querySelector("#wedding-music");
 
+  async function waitForAnimation(element, limit) {
+    const animations = element.getAnimations?.() || [];
+    if (!animations.length) return;
+    let timer;
+    try {
+      await Promise.race([
+        Promise.allSettled(animations.map(animation => animation.finished)),
+        new Promise(resolve => { timer = setTimeout(resolve, limit); })
+      ]);
+    } finally {
+      clearTimeout(timer);
+    }
+  }
+
   function finishOpening() {
     envelope.close();
     const section = location.hash ? document.getElementById(location.hash.slice(1)) : null;
@@ -22,7 +36,7 @@
     const animate = !reducedMotion.matches;
     if (animate) {
       envelope.classList.add("envelope-opening");
-      await Promise.allSettled(flap.getAnimations().map(animation => animation.finished));
+      await waitForAnimation(flap, 1650);
     }
     if (withMusic) {
       music.play().catch(() => {
@@ -32,7 +46,7 @@
     if (animate) {
       document.querySelector("main").classList.add("cover-reveal");
       envelope.classList.add("envelope-exiting");
-      await Promise.allSettled(envelope.getAnimations().map(animation => animation.finished));
+      await waitForAnimation(envelope, 850);
     }
     finishOpening();
   }
@@ -42,5 +56,5 @@
     event.preventDefault();
     openInvitation();
   });
-  envelope.showModal();
+  if (typeof envelope.showModal === "function") envelope.showModal();
 }

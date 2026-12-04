@@ -6,6 +6,7 @@ const motionPreference = matchMedia("(prefers-reduced-motion: reduce)");
 
 let routeAnimationFrame;
 let routeFinished = false;
+let lastRouteProgress;
 let stepObserver;
 
 function updateRoute() {
@@ -13,6 +14,8 @@ function updateRoute() {
   const bounds = scheduleRoute.getBoundingClientRect();
   const visibleHeight = window.innerHeight * 0.79 - bounds.top;
   const progress = Math.min(1, Math.max(0, visibleHeight / (bounds.height * 0.95)));
+  if (progress === lastRouteProgress) return;
+  lastRouteProgress = progress;
   routeMask.style.setProperty("--route-progress", progress);
 
   if (progress === 1 && !routeFinished) {
@@ -58,6 +61,11 @@ motionPreference.addEventListener("change", configureScheduleMotion);
 configureScheduleMotion();
 
 if ("IntersectionObserver" in window && !motionPreference.matches) {
+  const ribbon = document.querySelector(".invite-track");
+  new IntersectionObserver(([entry]) => {
+    ribbon.classList.toggle("is-offscreen", !entry.isIntersecting);
+  }).observe(ribbon.parentElement);
+
   const revealObserver = new IntersectionObserver((entries, observer) => {
     for (const entry of entries) {
       if (!entry.isIntersecting) continue;

@@ -2,6 +2,7 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//Dmitry and Ulyana//Wedding Invitation//RU
 CALSCALE:GREGORIAN
+X-WR-CALNAME:Свадьба Дмитрия и Ульяны
 BEGIN:VEVENT
 UID:wedding-20270721-dmitry-ulyana@wedding.local
 DTSTAMP:20261203T000000Z
